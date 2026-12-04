@@ -1,10 +1,8 @@
 name: CI
 
 on:
-  push:
-    branches-ignore: [develop, production]
   pull_request:
-    branches: [develop, production]
+    branches: [staging]
 
 jobs:
   test:
