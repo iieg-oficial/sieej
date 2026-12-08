@@ -4,6 +4,13 @@ Todas las notas relevantes del proyecto SIEEJ. Formato basado en
 [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 [SemVer](https://semver.org/lang/es/).
 
+## [2.4.2] - 2026-12-08
+
+### Agregado
+
+- Botón «Documentación» en el header y en el menú de usuario, que abre la documentación del SIEEJ en
+  otra pestaña. La dirección sale de `VITE_DOCS_URL`; vacía, el botón no aparece.
+
 ## [2.4.1] - 2026-11-17
 
 ### Cambiado
