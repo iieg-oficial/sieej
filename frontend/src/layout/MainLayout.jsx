@@ -10,6 +10,8 @@ import Button from '@components/Button';
 import EnvBadge from '@components/EnvBadge';
 import IncompleteBadge from '@components/IncompleteBadge';
 import ColibriReportButton from '@components/ColibriReportButton';
+import DocsLink from '@components/DocsLink';
+import { DOCS_URL } from '@helpers/docsUrl';
 import ClosePage from '@pages/ClosePage';
 import { FormsProvider } from '@forms/context/FormsContext';
 import { CatalogosProvider } from '@forms/context/CatalogosContext';
@@ -78,6 +80,7 @@ const Header = () => {
                 <img src={logoJal} alt="Logo Jalisco" className="h-11 hidden lg:block" />
             </div>
             <div className="flex items-center gap-3">
+                <DocsLink className="hidden md:inline-flex" />
                 <div className="text-[#C39AD3] text-[14px] text-right font-bold leading-none hidden md:block">
                     {user?.nombre} {user?.apellido}<br />
                     <span className="opacity-75 text-[10px]">{user?.email}</span>
@@ -129,6 +132,19 @@ const Header = () => {
                                     </span>
                                 )}
                             </button>
+                            {DOCS_URL && (
+                                <a
+                                    role="menuitem"
+                                    href={DOCS_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Documentación (abre en otra pestaña)"
+                                    onClick={() => setMenuOpen(false)}
+                                    className="block w-full text-left px-4 py-2 hover:bg-gray-100 text-black"
+                                >
+                                    Documentación
+                                </a>
+                            )}
                             <button
                                 role="menuitem"
                                 onClick={onLogout}

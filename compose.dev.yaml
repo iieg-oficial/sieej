@@ -16,6 +16,7 @@ services:
       VITE_DISABLED_EDITION: ${VITE_DISABLED_EDITION:?Falta VITE_DISABLED_EDITION en el .env}
       VITE_COLIBRI_SOURCE_APP: ${VITE_COLIBRI_SOURCE_APP:?Falta VITE_COLIBRI_SOURCE_APP en el .env}
       VITE_COLIBRI_API_KEY: ${VITE_COLIBRI_API_KEY?Falta VITE_COLIBRI_API_KEY en el .env (puede ir vacio)}
+      VITE_DOCS_URL: ${VITE_DOCS_URL?Falta VITE_DOCS_URL en el .env (puede ir vacio)}
       BACKEND_DEV_TARGET: ${BACKEND_DEV_TARGET:?Falta BACKEND_DEV_TARGET en el .env}
       MARIACHI_DEV_TARGET: ${MARIACHI_DEV_TARGET?Falta MARIACHI_DEV_TARGET en el .env (puede ir vacio)}
     volumes:
