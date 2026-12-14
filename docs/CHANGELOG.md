@@ -4,6 +4,12 @@ Todas las notas relevantes del proyecto SIEEJ. Formato basado en
 [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 [SemVer](https://semver.org/lang/es/).
 
+## [2.4.3] - 2026-12-14
+
+### Corregido
+
+- CVEs HIGH de Trivy en el frontend: `react-router` 8.3.0 → 8.5.3.
+
 ## [2.4.2] - 2026-12-08
 
 ### Agregado
